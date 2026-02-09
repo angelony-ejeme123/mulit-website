@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>University Website Design</title>
+</head>
+<body>
+
+    <header id="header" class="scrolled">
+         <nav>
+    <a href="index.html"><img src="assest/logo.png" alt="logo"></a>
+    <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+
+    </div>
+    <i class="fa fa-bars" onclick="showMenu()"></i>
+  </nav>
+    </header>
+
+<section class="sub-header">
+ 
+   <h1>About Us</h1>
+</section>
+
+
+   <!-- About us content -->
+
+   <section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1>We are the world's largest university</h1>
+            <p>The term "Global Horizon University" often refers to a conceptual <br> or emerging model of higher education characterized by massive scale, internationalization,  <br>and the integration of digital technologies to bridge geographical divides. <br> In the context of the world's largest universities, these institutions—often called <br> "Mega-Universities"—are defined by their ability to enroll hundreds of thousands, or even millions, <br> of students through a combination of physical campuses and sophisticated distance-learning infrastructures.</p>
+            <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+        </div>
+        <div class="about-col">
+            <img src="assest/about.jpg" alt="ABOUT">
+
+        </div>
+
+    </div>
+
+   </section>
+
+
+
+
+
+
+
+  <!-- footer -->
+
+       <section class="footer">
+        <h4>About Us</h4>
+        <P>Global Horizon University is known for its innovative teaching methods and personalized learning experiences,  <br> ensuring students can achieve their academic goals regardless of geographic or financial constraints. </P>
+        <div class="icons">
+           <i class="fa fa-facebook" ></i>
+           <i class="fa fa-twitter" ></i>
+           <i class="fa fa-instagram" ></i>
+           <i class="fa fa-linkedin" ></i>
+        </div>
+        <p>Made with <i class="fa fa-heart-o" ></i>  by AngelDev </p>
+       </section>
+    
+
+  
+<!-- javaSript for menu -->
+
+<script>
+    var navLinks = document.getElementById("navLinks")
+
+    function showMenu(){
+         navLinks.style.right="0";
+    }
+    
+    function hideMenu(){
+         navLinks.style.right="-200px";
+    }
+</script>
+    
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>University Website Design</title>
+</head>
+<body>
+    <header id="header" class="scrolled">
+      <nav>
+    <a href="index.html"><img src="assest/logo.png" alt="logo"></a>
+    <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+
+    </div>
+    <i class="fa fa-bars" onclick="showMenu()"></i>
+  </nav>
+
+    </header>
+
+<section class="sub-header">
+    <h1>Our Courses</h1>
+</section>
+
+
+<section class="course">
+    <h1>Courses We Offer</h1>
+    <p>Explore our diverse courses that ignite curiosity and build skills for tomorrow. <br> From tech and business to arts and sciences, there’s something for every learner.</p>
+
+    <div class="row">
+        <div class="course-col">
+     <h3>Computer Science</h3>
+     <p>Learn programming, web development, and artificial intelligence to prepare for a future in technology and innovation.</p>
+        </div>
+        <div class="course-col">
+     <h3>Business Management</h3>
+     <p>Gain the skills to lead, manage, and grow businesses effectively, with courses in finance, marketing, and entrepreneurship..</p>
+        </div>
+        <div class="course-col">
+     <h3>Data Analysis</h3>
+     <p>Master the skills to collect, process, and interpret data to make informed decisions in business, research, and technology.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- facilities -->
+
+<section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>Our campus features modern classrooms, advanced labs, a well-equipped library,<br> comfortable learning spaces, and a welcoming cafeteria that offers a variety of healthy and delicious meals for students to enjoy.</p>
+          
+        <div class="row">
+            <div class="facilities-col">
+                <img src="assest/library.png" alt="libray">
+                 <h3>World Class Library</h3>
+                 <p>Our university is home to one of the largest libraries, offering vast learning resources, quiet study areas, and access to thousands of books and digital materials.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="assest/basketball.png" alt="libray">
+                 <h3>Largest Play Ground</h3>
+                 <p>Our campus boasts one of the largest playgrounds, providing a spacious and safe environment for sports, recreation, and student activities.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="assest/cafeteria.png" alt="libray">
+                 <h3>Tasty and Healthy Food</h3>
+                  <p>We provide tasty and healthy meals that keep students energized, focused, and ready to learn every day.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+<!-- footer -->
+
+       <section class="footer">
+        <h4>About Us</h4>
+        <P>Global Horizon University is known for its innovative teaching methods and personalized learning experiences,  <br> ensuring students can achieve their academic goals regardless of geographic or financial constraints. </P>
+        <div class="icons">
+           <i class="fa fa-facebook" ></i>
+           <i class="fa fa-twitter" ></i>
+           <i class="fa fa-instagram" ></i>
+           <i class="fa fa-linkedin" ></i>
+        </div>
+        <p>Made with <i class="fa fa-heart-o" ></i>  by AngelDev </p>
+       </section>
+    
+
+  
+<!-- javaSript for menu -->
+
+<script>
+    var navLinks = document.getElementById("navLinks")
+
+    function showMenu(){
+         navLinks.style.right="0";
+    }
+    
+    function hideMenu(){
+         navLinks.style.right="-200px";
+    }
+</script>
+    
+</body>
+</html>
