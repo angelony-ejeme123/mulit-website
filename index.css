@@ -145,8 +145,9 @@ nav img{
   nav .fa{
     display: block;
     color: #fff;
+    
     margin: 10px;
-    font-size: 2px;
+    font-size: 23px;
     cursor: pointer;
   }
 
